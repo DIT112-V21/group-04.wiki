@@ -9,7 +9,7 @@
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Autonomous-driving">Autonomous driving</a>
 
 ## Team Members
-* Kevin Ayad - Product Owner
+* Kevin Ayad - Scrum Master
 * Younis Akel - Developer
 * Nils Dunlop - Developer
 * Jihan Phanivong - Developer
