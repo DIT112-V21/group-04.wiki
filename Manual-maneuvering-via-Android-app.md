@@ -12,4 +12,4 @@ Allow  the car to be maneuvered manually by a user via the app.
 
 # Non-Functional Requirements
 * The car should react to instructions from the app in less than one second.
-* The car should be  stop in less than half a second when instructed by the user via the app
+* The car should stop in less than half a second when instructed by the user via the app
