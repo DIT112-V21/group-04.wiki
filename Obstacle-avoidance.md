@@ -1,5 +1,5 @@
 ### Description:
-Using an ultrasonic sensor, the vehicle should stop when an obstacle is detected about 30cm away from it. 
+Using an ultrasonic sensor, the vehicle should avoid obstacles that are 30cm away from it. 
 
 ### Functional Requirements: 
 
