@@ -1,10 +1,9 @@
 # Description 
-The project implements continuous integration by utilizing the Travis CI framework ensuring that our product works on all various types of systems. The automated testing would run on the Travis CI. Using this principle the code and quality of product would be kept at the highest standards.
+The project implements continuous integration by utilizing Github actions, ensuring that our product works on all various types of systems. Github actions would also be used to run automated tests. Using this principle, the code and quality of the product would be kept at the highest standards.
 
 ## Quality Assurance
 * Apply and refactor our code so it follows OOP design principles in order to ensure reusability and readability
 
 ## Continuous Integration
-* Use a Travis CI framework to confirm the project build of each pull request
+* Use Github actions to confirm the project build on each pull request and push.
 * Implement automated tests for the main functionalities of the application.
-* Integrate complexity report with Travis-CI
