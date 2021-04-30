@@ -7,6 +7,7 @@
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Continuous-integration">Continuous Integration</a>
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Feedback-to-user-and-analysis-of-data">Feedback to user and analysis of data</a>
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Autonomous-driving">Autonomous driving</a>
+* <a href="https://github.com/DIT112-V21/group-04/wiki/Security">Security</a>
 
 ## Team Members
 * Kevin Ayad - Scrum Master
