@@ -11,6 +11,7 @@ Allow  the car to be maneuvered manually by a user via the app.
 * The car’s acceleration should be (optionally) determined by the instructions from the user via the app.
 * The car should not drive forwards via manual control when an obstacle is detected.
 * The car should be able to move backwards when an obstacle is detected in the front.
+* The car should be able to detect an obstacle from behind while driving backwards.
 
 ## Non-Functional Requirements
 * The car should react to instructions from the app in less than one second.
