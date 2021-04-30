@@ -1,8 +1,8 @@
-# Description
+## Description
 
 Allow  the car to be maneuvered manually by a user via the app.
 
-# Functional Requirements
+## Functional Requirements
 
 * The car in the emulator should stop when the user instructs it via the app.
 * The car in the emulator should be able to move forwards and backwards when the car receives an instruction from the user via the app.
@@ -12,6 +12,6 @@ Allow  the car to be maneuvered manually by a user via the app.
 * The car should not drive forwards via manual control when an obstacle is detected.
 * The car should be able to move backwards when an obstacle is detected in the front.
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 * The car should react to instructions from the app in less than one second.
 * The car should stop in less than half a second when instructed by the user via the app
