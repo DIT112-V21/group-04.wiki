@@ -1,11 +1,11 @@
 ## Description
-The car should be able to drive to a specific location that the user chooses without crashing into any obstacles. 
+The car should be able to enter a auto driving mode where it will move forward while considering any obstacles.
 
 ## Functional Requirements
-* The user should be able to choose a location
-* The car should be able to know when it is getting closer to a obstacle
-* The car should be able to avoid obstacles
+* The user should be able to enter and exit auto driving mode, by a simple button changing color based on auto driving mode being on or off.
+* The car should be able to drive itself with the user handsfree.
+* The car should be able to avoid obstacles.
 
 ## Non-Functional Requirements
-* The car should choose to take the shortest path to the location
-* The car should be able to avoid 90% of the obstacles
+* The auto driving mode should allow the user to not be giving input for at least 2 minutes.
+* The car should be able to avoid 100% of the obstacles.
