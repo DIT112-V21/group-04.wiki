@@ -7,4 +7,4 @@ Android app with user interface to control car emulator, Interact with other fea
 
 ### Non-Functional Requirements
 * NFR1: app should be easy to use for at least 90% of users
-* NFR2: app should be fast on connectivity, at least 500mb/s.
+* NFR2: app should be fast on connectivity, user receives notification when connected.
