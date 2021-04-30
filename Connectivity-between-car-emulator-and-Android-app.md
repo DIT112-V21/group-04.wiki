@@ -1,3 +1,6 @@
+## Description
+Communication between the car and Android app is handled using the MQTT protocol.
+
 ## Functional Requirements: 
 
 * The emulator shall receive the instructions/commands from the application.
