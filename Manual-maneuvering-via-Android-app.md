@@ -1,6 +1,6 @@
 ## Description
 
-Allow  the car to be maneuvered manually by a user via the app.
+The car should be maneuvered manually by a user via a joystick in the app. The joystick allows the user to control the speed depending on how far out it is moved, which makes adjusting the speed simple and also would assist in situations where precise movements are necessary. Along with speed controls, the user is also able to change the direction of the car by using the joystick.
 
 ## Functional Requirements
 
