@@ -1,5 +1,5 @@
 ## Description
-Communication between the car and Android app is handled using the MQTT protocol.
+Communication between the car and Android app is handled using the MQTT protocol and an AWS server.
 
 ## Functional Requirements: 
 
