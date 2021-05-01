@@ -1,5 +1,5 @@
 ## Description:
-Using an ultrasonic sensor, the vehicle should avoid obstacles that are 30cm away from it. 
+Using an ultrasonic sensor, the vehicle should avoid obstacles that are 30cm away from it. The car should be able to move in the opposite direction from the object. This would prevent the car from colliding and potentially being damaged. 
 
 ## Functional Requirements: 
 
