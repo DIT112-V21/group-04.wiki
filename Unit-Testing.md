@@ -6,4 +6,4 @@ Unit testing will be implemented for the Android app and Arduino car parts of th
 * Unit testing should provide feedback on if certain units of the Android app code are functioning as expected.
 * Unit testing should provide feedback on if certain units of the Arduino code are functioning as expected.
 ## Non-Functional Requirements
-* The unit tests should ensure that the units of code that are being tested, are actually functioning as expected 100% of the time.
+* The unit tests should be able to correctly ensure/determine that the units of code that are being tested are actually functioning as expected.
