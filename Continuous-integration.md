@@ -1,4 +1,4 @@
-# Description 
+## Description 
 The project implements continuous integration by utilizing Github actions. An automated test runs each time a user pushes or creates a pr in the github page. There are two automates tests, a arduino CI test and a android CI test. All of these tests are runned on a universal system ensuring that our product works on all various types of systems. Following the continuous integration principle, allows the developers to easily and quickly know when the app compiling fails. Giving the developers a simple a way to notice bugs and ensure that the code and quality of the product is kept at the highest standards. Also, giving new viewers of the github page a view of the functionality rate of the system.
 
 ## Functional Requirements
