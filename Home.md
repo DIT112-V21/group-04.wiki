@@ -12,6 +12,7 @@ Below you will find the home pages for each of the project's features, as well a
 * [Continuous integration](https://github.com/DIT112-V21/group-04/wiki/Continuous-integration)
 * [Documentation](https://github.com/DIT112-V21/group-04/wiki/Documentation)
 * [Feedback to user and analysis of data](https://github.com/DIT112-V21/group-04/wiki/Feedback-to-user-and-analysis-of-data)
+* [Improvements](https://github.com/DIT112-V21/group-04/wiki/Improvements)
 * [Manual maneuvering via Android app](https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app)
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance)
 * [Security](https://github.com/DIT112-V21/group-04/wiki/Security)
