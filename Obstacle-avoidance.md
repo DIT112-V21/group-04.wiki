@@ -16,7 +16,7 @@ Using an ultrasonic sensor and Infrared sensor, the Medcar should avoid obstacle
 
 ## Non-Functional Requirements
 
-* The car should stop 100% of the time when an obstacle is detected in the front/back.
+* The car should stop 95% of the time when an obstacle is detected in the front/back.
 * The car should take no more than 1 second to stop when an obstacle is detected in the front/back.
 
 ## Example
