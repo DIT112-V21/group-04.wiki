@@ -15,10 +15,10 @@ Below you will find the home pages for each of the project's features, as well a
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Security">Security</a>
 
 ## Team Members
-* Kevin Ayad - Scrum Master
-* Younis Akel - Developer
-* Nils Dunlop - Developer
-* Jihan Phanivong - Developer
-* Noor Ul Eeman Asim - Developer
-* Markus Järveläinen - Developer
-* Markus Emilio Puerto Gutiérrez - Developer
+- [Nils Dunlop](https://github.com/NilsDunlop) - gusdunlni@student.gu.se
+- [Markus Emilio Puerto Gutiérrez](https://github.com/puerto-hub) - guspuema@student.gu.se
+- [Jihan Phanivong](https://github.com/JihanP) - jihan8497@gmail.com
+- [Noor Ul Eeman Asim](https://github.com/gusasino) - gusasino@student.gu.se
+- [Kevin Ayad](https://github.com/kevinayad) - Kevinayad@hotmail.com
+- [Markus Järveläinen](https://github.com/MarkusJ299) - gusjarmap@student.gu.se
+- [Younis Akel](https://github.com/Marble879) - younisakel879@gmail.com
