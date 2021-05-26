@@ -1,6 +1,6 @@
 ## Description
 
-This milestone is about looking through the code and finding all bugs present ensuring that there are no bugs in the system. By doing so, we make sure that every part of the code is up to date, and that the application runs as it was planned to.
+This milestone is about finalizing the software in sprint 4, and looking through the code and finding all bugs present ensuring that there are no bugs in the system. By doing so, we make sure that every part of the code is up to date, and that the application runs as it was planned to.
 
 ## Functional Requirements 
 
