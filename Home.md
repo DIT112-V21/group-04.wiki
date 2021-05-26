@@ -10,6 +10,7 @@ Below you will find the home pages for each of the project's features, as well a
 * [Autonomous driving](https://github.com/DIT112-V21/group-04/wiki/Autonomous-driving)
 * [Connectivity between car emulator and Android app](https://github.com/DIT112-V21/group-04/wiki/Connectivity-between-car-emulator-and-Android-app)
 * [Continuous integration](https://github.com/DIT112-V21/group-04/wiki/Continuous-integration)
+* [Documentation](https://github.com/DIT112-V21/group-04/wiki/Documentation)
 * [Feedback to user and analysis of data](https://github.com/DIT112-V21/group-04/wiki/Feedback-to-user-and-analysis-of-data)
 * [Manual maneuvering via Android app](https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app)
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance)
