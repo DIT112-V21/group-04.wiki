@@ -30,7 +30,7 @@ This would ensure an environment where the developer would easily be able to tes
 * The unit testing should be easily modifiable so that if new functions are added related tests can be easily made.
 
 ## Non-Functional Requirements
-* The android tests should provide test accuracy of notifying errors in part of code 100% of the time.
+* The Android tests should provide test accuracy of notifying errors in part of code 100% of the time.
 * The Arduino tests should provide test accuracy of notifying errors in part of code 100% of the time.
 
 ## Example
