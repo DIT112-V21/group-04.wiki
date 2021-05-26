@@ -18,3 +18,8 @@ Using an ultrasonic sensor and Infrared sensor, the Medcar should avoid obstacle
 * The system/car should alert the driver 100% of the time when an obstacle is detected
 * The system/car should vibrate the drivers phone/app 100% of the time when an obstacle is detected
 
+
+## Example
+
+A medical staff member is currently manually maneuvering the Medcar. The medical staff member takes a wrong turn and ends up in a dead end. The sensor detects an obstacle (wall) that is 30cm away from the Medcar. The car then starts to break and comes to a stop, avoiding the obstacle. The medical staff member's phone is then vibrated, and they also receive a popup notification on the app. The medical staff member tries to drive forward again, but the Medcar does not move forward and another vibration/on-screen pop up occurs. The medical staff member then maneuvers the car to drive backwards, and can afterwards continue to drive the Medcar to the intended destination.
+
