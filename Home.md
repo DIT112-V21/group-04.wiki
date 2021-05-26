@@ -1,3 +1,8 @@
+## Introduction
+Welcome to the Group 4 MedCar project. To get to our README file click on this link: <a href=https://github.com/DIT112-V21/group-04/blob/master/README.md>README</a>
+
+Below you will find the home pages for each of the project's features, as well as a list of the members and their roles of the team.
+
 ## Features
 
 * <a href="https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance">Obstacle avoidance</a>
