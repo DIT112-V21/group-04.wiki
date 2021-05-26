@@ -11,6 +11,7 @@ Using an ultrasonic sensor and Infrared sensor, the Medcar should avoid obstacle
 * The system should vibrate the drivers phone when an obstacle has been detected.
 * The car, when driving forwards, should stop when an obstacle is detected at a distance of about 30cm.
 * The car, when driving backwards, should stop when an obstacle is detected at a distance of about 30cm.
+* The car should not be able to drive faster than 60% of its maximum speed, so that it can stop in time when an obstacle is detected.
 
 ## Non-Functional Requirements
 
