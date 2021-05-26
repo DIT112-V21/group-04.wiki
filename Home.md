@@ -1,3 +1,7 @@
+****
+# Welcome to the MedCar Wiki
+****
+
 ## Introduction
 
 Welcome to the Group 4 MedCar project. To get to our README file click on this link: <a href=https://github.com/DIT112-V21/group-04/blob/master/README.md>README</a>
