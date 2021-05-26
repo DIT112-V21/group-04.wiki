@@ -4,9 +4,11 @@ Android application with a user interface for selecting, connecting to and contr
 
 ## Functional Requirements 
 
+* The app shall allow users to select server, i.e. online or offline (localhost).
 * The app shall allow users to connect to an available Arduino car in the system.
-* The app shall allow manual car control with a joystick.
-* The app shall allow switching between manual and autonomous driving.
+* The app shall allow manual car control of the car with a joystick.
+* The app shall allow switching between manual and autonomous driving of the car.
+* The UI of the app shall show users status messages about connection, obstacle detection and other messages such as confirmation feedback.
 
 ## Non-Functional Requirements
 
