@@ -6,14 +6,15 @@ Below you will find the home pages for each of the project's features, as well a
 
 ## Features
 
-* [Obstacle avoidance](https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance)
 * [Android app with UI for car control and more](https://github.com/DIT112-V21/group-04/wiki/Android-app-with-UI-for-car-control-and-more)
+* [Autonomous driving](https://github.com/DIT112-V21/group-04/wiki/Autonomous-driving)
 * [Connectivity between car emulator and Android app](https://github.com/DIT112-V21/group-04/wiki/Connectivity-between-car-emulator-and-Android-app)
-* [Manual maneuvering via Android app](https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app)
 * [Continuous integration](https://github.com/DIT112-V21/group-04/wiki/Continuous-integration)
 * [Feedback to user and analysis of data](https://github.com/DIT112-V21/group-04/wiki/Feedback-to-user-and-analysis-of-data)
-* [Autonomous driving](https://github.com/DIT112-V21/group-04/wiki/Autonomous-driving)
+* [Manual maneuvering via Android app](https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app)
+* [Obstacle avoidance](https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance)
 * [Security](https://github.com/DIT112-V21/group-04/wiki/Security)
+* [Unit Testing](https://github.com/DIT112-V21/group-04/wiki/Unit-Testing)
 
 ## Team Members
 
