@@ -9,7 +9,7 @@
     <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/5">Milestone</a></li>
     </ul>
-  <li><a href="https://github.com/DIT112-V21/group-04/wiki/Connectivity-between-car-emulator-and-Android-app">Connectivity between car emulator and Android App</a></li>
+  <li><a href="https://github.com/DIT112-V21/group-04/wiki/Connectivity-between-car-emulator-and-Android-app">Connectivity between car emulator and Android app</a></li>
 <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/6">Milestone</a></li>
     </ul>
@@ -33,7 +33,7 @@
     <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/8">Milestone</a></li>
     </ul>
-  <li><a href="https://github.com/DIT112-V21/group-04/wiki/Unit-Testing">Unit Testing</a></li>
+  <li><a href="https://github.com/DIT112-V21/group-04/wiki/Unit-testing">Unit testing</a></li>
     <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/11">Milestone</a></li>
     </ul>
