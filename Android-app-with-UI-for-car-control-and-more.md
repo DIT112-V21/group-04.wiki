@@ -1,0 +1,18 @@
+## Description
+
+Android application with a user interface for selecting, connecting to and controlling the Arduino cars that are part of the system. Controlling can either be conducted manually with a joystick or by toggling autonomous driving mode. The UI includes a camera feed from the car to the driving screen. The app is also where users can choose whether to use the car online or offline (remote server or local host). The app also displays feedback messages about the car and connection. Logging into remote servers is also done via this app.
+
+## Functional Requirements 
+
+* The app shall allow users to connect to an available Arduino car in the system.
+* The app shall allow manual car control with a joystick.
+* The app shall allow switching between manual and autonomous driving.
+
+## Non-Functional Requirements
+
+* The UI should be easy and straightforward for at least 90% of surveyed users.
+* The app should allow a user to drive an available Arduino car with 4 clicks/taps on the screen within the UI (excluding writing username and password).
+
+## Example
+
+A medical worker in a hospital needs to deliver medicine to a patient. An Arduino car is available and loaded with medicine in a container. The medical worker picks up a smartphone, opens the application, selects offline mode as the car will be used within the same department. The medical worker selects the available car and connects to it. A message is displayed that the app and car is connected, the medical worker then enables autonomous driving to let the car drive down the corridor by itself. Once the car is getting close to the patient's room, the medical worker disables autonomous driving and drives manually with the joystick. Navigation is done by looking at the camera feed within the UI.
