@@ -14,7 +14,7 @@ Below you will find the home pages for each of the project's features, as well a
 * [Manual maneuvering via Android app](https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app)
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-04/wiki/Obstacle-avoidance)
 * [Security](https://github.com/DIT112-V21/group-04/wiki/Security)
-* [Unit Testing](https://github.com/DIT112-V21/group-04/wiki/Unit-Testing)
+* [Unit testing](https://github.com/DIT112-V21/group-04/wiki/Unit-testing)
 
 ## Team Members
 
