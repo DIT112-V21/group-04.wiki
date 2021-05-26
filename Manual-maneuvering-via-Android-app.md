@@ -4,10 +4,10 @@ The car should be maneuvered manually by a user via a joystick in the app. The j
 
 ## Functional Requirements
 
-* The car in the emulator should stop when the user releases the joystick it via the app.
-* The car in the emulator should be able to move forwards and backwards when the car receives an instruction from the user via the app.
-* The car in the emulator should be able to move left and right when the car receives an instruction from the user via the app.
-* The car in the emulator should be able to move forwards, backwards, left and right at different speeds determined by the instructions from the user via the app.
+* The car should stop when the user releases the joystick via the app.
+* The car should be able to move forwards and backwards when the car receives an instruction from the user via the app.
+* The car should be able to move left and right when the car receives an instruction from the user via the app.
+* The car should be able to move forwards, backwards, left and right at different speeds determined by the instructions from the user via the app.
 * The car’s acceleration should be determined by how far out the joystick is pushed by the user via the app.
 
 
