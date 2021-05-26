@@ -25,6 +25,10 @@
     <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/4">Milestone</a></li>
     </ul>
+  <li><a href="https://github.com/DIT112-V21/group-04/wiki/Improvements">Improvements</a></li>
+    <ul>
+      <li><a href="https://github.com/DIT112-V21/group-04/milestone/10">Milestone</a></li>
+    </ul>
   <li><a href="https://github.com/DIT112-V21/group-04/wiki/Manual-maneuvering-via-Android-app">Manual maneuvering via Android app</a></li>
     <ul>
       <li><a href="https://github.com/DIT112-V21/group-04/milestone/3">Milestone</a></li>
