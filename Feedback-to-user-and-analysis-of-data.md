@@ -3,17 +3,18 @@ The feedback feature is responsible of giving the user of the app the a visual i
 
 ## Functional Requirements
 * The system shall notify the user about technical events, for instance connectivity issues, by a green or red display text.
-* The system shall provide the user with popup messages about certain sensor inputs like obstacle detection.
+* The system shall provide the user with popup messages when an obstacle has been detected by the Medcar.
 * The autonomous driving shall notify the user when autonomous driving is in action and not, by a changing button.
 * The system shall provide feedback based on the cars status, such as its speed/direction.
-* The system shall provide feedback as phone vibrations when certain situations occur, such as obstacle avoidance.
+* The system shall provide feedback as phone vibrations when the Medcar detects obstacles.
 * The system shall provide feedback if the app is connected or disconnected to the server by having a temporary pop up message.
 * The system shall provide feedback to the user when he selects a car so that he does not select the wrong car.
 
 ## Non-Functional Requirements
 * The system shall provide feedback to the user 100% of the times if the system is connected/disconnected from the server.
 * The system shall provide feedback to the user 100% of the times when he selects a car.
-* The system shall provide feedback to the user 90% of the times when a obstacle is detected.
+* The system shall alert the driver 100% of the time when an obstacle is detected
+* The system shall vibrate the drivers phone/app 100% of the time when an obstacle is detected
 * The feedback should be worded in a way that 95% of the users understands.
 
 ## Example
