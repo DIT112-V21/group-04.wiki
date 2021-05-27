@@ -19,6 +19,14 @@ Android application with a user interface for selecting, connecting to, and cont
 
 A medical worker in a hospital needs to deliver medicine to a patient. An Arduino car is available and loaded with medicine in a container. The medical worker picks up a smartphone, opens the application, selects offline mode as the car will be used within the same department. The medical worker selects the available car and connects to it. A message is displayed that the app and car are connected, the medical worker then enables autonomous driving to let the car drive down the corridor by itself. Once the car is getting close to the patient's room, the medical worker disables autonomous driving and drives manually with the joystick. Navigation is done by looking at the camera feed within the UI.
 
+******
+### Portrait mode
 <p align="center">
-    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Android-App-Vertical.gif" height="1000">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Android-App-Vertical.gif" height="800">
+</p>
+
+******
+### Landscape mode
+<p align="center">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Android-App-Horizontal.gif" width="800">
 </p>
