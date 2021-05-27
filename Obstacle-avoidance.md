@@ -23,3 +23,6 @@ Using an ultrasonic sensor and Infrared sensor, the Medcar should avoid obstacle
 
 A medical staff member is currently manually maneuvering the Medcar. The medical staff member takes a wrong turn and ends up in a dead end. The sensor detects an obstacle (wall) that is 30cm away from the Medcar. The car then starts to break and comes to a stop, avoiding the obstacle. The medical staff member tries to drive forward again, but the Medcar does not move forward as an obstacle is still being detected in the front. The medical staff member then maneuvers the car to drive backwards, and can afterwards continue to drive the Medcar to the intended destination.
 
+<p align="center">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/ObsAvoidance.gif" width"800" height="600">
+</p>
