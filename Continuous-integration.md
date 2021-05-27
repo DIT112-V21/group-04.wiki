@@ -15,5 +15,5 @@ The project implements continuous integration by utilizing Github actions. An au
 A new medical facility wants to improve its medical system by adding simple cars that would assist in handing out medicine and equipment. They stumble upon the Medcar app and are a bit doubtful how reliable the system is since they only want the best of the best. Using the continuous integration checks that are seen on the Github page the medical facility can be more confident in our system and trust our app and add the Medcar app into their medical system's procedures.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/ruslBeCxuu0uBsds1N/giphy.gif" />
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/CI3.gif">
 </p>
