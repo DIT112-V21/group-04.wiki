@@ -19,3 +19,8 @@ The feedback feature is responsible for giving the user of the app a piece of vi
 
 ## Example
 A medical worker opens the Medcar app and selects if the app is going to use an online or offline server. When the worker selects a car there is a pop-up message that informs the user about which car has been selected. When the worker presses the "connect" button there is another message that pops up and informs the worker if the app has been successfully connected or if it's disconnected from the server. There is also a small text on the bottom right that either says "connected" or "disconnected". When the worker later chooses to deliver some medicine to a patient, the worker accidentally looks away from the screen and the car is about to drive into a wall. When the worker looks back at the screen the car just stopped by itself and there is a pop-up message that says "Obstacle detected" and the phone is vibrating.
+*****
+
+<p align="center">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Feedback.gif" height="500">
+</p>
