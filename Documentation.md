@@ -9,3 +9,14 @@ The project should include documentation about each milestone and feature in the
 ## Example
 
 A medical worker is assigned to use the media in a medical facility but is unsure how to use it correctly. The medical worker reads the documentation and gets a better understanding of how to use the app. Now the medical worker can drive the car and save lives!
+
+## Sprint progress videos
+
+#### Sprint 1 progress
+[![Sprint 1 progress video](https://img.youtube.com/vi/gAemX8FFedU/0.jpg)](https://www.youtube.com/watch?v=gAemX8FFedU)
+
+#### Sprint 2 progress
+[![Sprint 2 progress video](https://img.youtube.com/vi/H1MaOK4zTDE/0.jpg)](https://www.youtube.com/watch?v=H1MaOK4zTDE)
+
+#### Sprint 3 progress
+[![Sprint 3 progress video](https://img.youtube.com/vi/L3fd38SwvSY/0.jpg)](https://www.youtube.com/watch?v=L3fd38SwvSY)
