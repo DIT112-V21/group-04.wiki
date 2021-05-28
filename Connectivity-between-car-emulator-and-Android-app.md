@@ -15,3 +15,9 @@ The connectivity feature is responsible for having the Medcar and the android ap
 
 ## Example
 A medical worker opens the Medcar app and selects to use either online or offline mode. The online mode is going to use the AWS server and the offline mode is going to use localhost. When the worker has selected to use either online or offline mode then the worker will proceed to the car selection screen. After the worker has selected a car, the worker can now press the "connection" button. If the worker presses the connection button, a connection between the app and the emulator will be established via the MQTT broker. The worker will get a pop-up that informs the worker that the app and emulator have connected successfully. When the emulator and the app are connected, the worker could send over commands to the emulator by either use the joystick to steer the car or use the auto mode.  
+
+*****
+
+<p align="center">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Android-App-Vertical.gif" height="700">
+</p>
