@@ -11,14 +11,13 @@ Unit testing will be implemented for both the Android app and Arduino parts of t
 
 Likewise, the Arduino testing provides the developers an easy way to test every function related to the Medcar. 
 
-### The Arduino test would include:
-1. Check that the car's angle can be adjusted
-2. Check that the car stops if an obstacle detected in front
-3. Check that car stops if obstacle detected in back
-4. Check that car can move back if an obstacle detected in front
-5. Check that car can move forward if an obstacle detected in back
-6. Check that MQTT subscribes to the correct channels
-7. Check that when switching server, MQTT will set host, reconnect and resubscribe
+### The Arduino tests would include:
+1. Verify that adjusting the car speed works as expected under different conditions.
+2. Verify that adjusting the car angle/direction works works as expected under different conditions.
+3. Tests to ensure that the MQTT connection is set up properly.
+4. Tests to Check that obstacle avoidance is carried out as expected.
+5. Verify that obstacle avoidance notifications are published when expected.
+6. Verify that autonomous moving runs as expected.
 
 This would ensure an environment where the developer would easily be able to test each part of the code to ensure that each app and Arduino functionality works as intended. This would in turn improve the efficiency of finding potential bugs or errors in the code and ensure a highly functioning system.
  
