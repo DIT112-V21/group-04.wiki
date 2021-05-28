@@ -17,3 +17,9 @@ This milestone is about finalizing the software in sprint 4, and looking through
 ## Example
 
 A user connects to the manual control screen without having chosen a car, which the application is not supposed to allow. The user reports this bug and the developers make the changes needed. After the improvements have been made the user is unable to move to the next screen if they have not chosen a car, instead they get a pop-up that explains what the user should do next.
+
+*****
+
+<p align="center">
+    <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Android-App-Vertical.gif" height="700">
+</p>
