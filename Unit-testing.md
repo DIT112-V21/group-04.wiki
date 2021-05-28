@@ -34,7 +34,7 @@ This would ensure an environment where the developer would easily be able to tes
 * The Arduino tests should provide test accuracy of notifying errors in part of code 100% of the time.
 
 ## Example
-A medical staff complains to the developers that this new update of the Medcar app does not work and crashes when trying to drive the car. The Medcar developers check the unit tests. A unit test relating to the MQTT connection fails so this gives the Medcar developers knowledge of what is going wrong. This saves all the developers time and allows them to quickly fix the MQTT bug and update the app making all the medical staff happy! 😄 
+A medical staff complains to the developers that this new update of the Medcar app does not work and crashes when trying to drive the car. The Medcar developers check the unit tests. A unit test relating to the MQTT connection fails so this gives the Medcar developers knowledge of what is going wrong. This saves all the developers time and allows them to quickly fix the MQTT bug and update the app making all the medical staff happy!
 *****
 <p align="center">
     <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Unittest2.gif" height="600">
