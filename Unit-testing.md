@@ -20,6 +20,9 @@ Likewise, the Arduino testing provides the developers an easy way to test every 
 6. Verify that autonomous moving runs as expected.
 
 This would ensure an environment where the developer would easily be able to test each part of the code to ensure that each app and Arduino functionality works as intended. This would in turn improve the efficiency of finding potential bugs or errors in the code and ensure a highly functioning system.
+
+
+NOTE: The Arduino unit testing was implemented by following and adapting files/code from the following repository: https://github.com/platisd/reusable-testable-arduino-tutorial
  
 ## Functional Requirements
 * Unit testing should provide feedback on if certain units of the Android app code are functioning as expected.
