@@ -18,6 +18,8 @@ The car should be maneuvered manually by a user via a joystick in the app. The j
 ## Example
 The medical staff member needs to deliver medicine to a patient's room. The medical staff member moves the joystick forward and to the edge, which makes the Medcar begin to move forward at 60% of its maximum speed. The car has to make a sharp left, so the medical worker moves the joystick to the left, and also moves the joystick away from the edge. The Medcar then starts to maneuver left, and also reduces its speed. The medical staff member arrives at the intended location, and releases the joystick. This results in the Medcar coming to a halt.
 
+*****
+
 <p align="center">
     <img src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/ManualManeuvering.gif" height="500">
 </p>
