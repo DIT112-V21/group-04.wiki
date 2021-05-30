@@ -20,3 +20,6 @@ A medical worker is assigned to use the media in a medical facility but is unsur
 
 #### Sprint 3 progress
 [![Sprint 3 progress video](https://img.youtube.com/vi/L3fd38SwvSY/0.jpg)](https://www.youtube.com/watch?v=L3fd38SwvSY)
+
+#### Demo video
+[![Demo video](https://img.youtube.com/vi/lejZjGalVLY/0.jpg)](https://www.youtube.com/watch?v=lejZjGalVLY)
