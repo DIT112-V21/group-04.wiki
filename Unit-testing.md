@@ -45,4 +45,4 @@ A medical staff complains to the developers that this new update of the Medcar a
 
 
 <img align="left" src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_GIFS/Unittest2.gif" height="600"/>
-<img align="right" src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_Images/UpdatedCombined.png" width="700/>
+<img align="right" src="https://github.com/DIT112-V21/group-04/blob/FinalizeReadme/Documentation_Images/UpdatedCombined.png" width="600/>
